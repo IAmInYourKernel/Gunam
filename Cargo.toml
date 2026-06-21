@@ -1,6 +1,9 @@
 [package]
 name = "gunam"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+description = "On-premises device management agent — OTA, telemetry, panic isolation, offline-first sync"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/IAmInYourKernel/Gunam"
 
 [dependencies]
