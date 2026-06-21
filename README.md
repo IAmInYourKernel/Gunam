@@ -1,9 +1,7 @@
 # ⚡ Gunam
-
 [![Crates.io](https://img.shields.io/crates/v/gunam)](https://crates.io/crates/gunam)
-[![License: MIT/Apache-2.0](https://img.shields.io/badge/License-MIT%2FApache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.70%2B-orange.svg)](https://www.rust-lang.org/)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/yourusername/gunam/ci.yml)](https://github.com/yourusername/gunam/actions)
 
 **Gunam** — A cloud-free, FFI-first Rust agent for on-premises device management. OTA updates, telemetry, panic-safe operation, and offline-first sync.
 

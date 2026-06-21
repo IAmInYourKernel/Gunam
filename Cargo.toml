@@ -3,7 +3,12 @@ name = "gunam"
 version = "0.1.0"
 edition = "2021"
 description = "On-premises device management agent — OTA, telemetry, panic isolation, offline-first sync"
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 repository = "https://github.com/IAmInYourKernel/Gunam"
+
+
+keywords = ["ffi", "ota", "embedded", "device-management", "on-premises"]
+categories = ["embedded", "os", "network-programming"]
+readme = "README.md"
 
 [dependencies]
