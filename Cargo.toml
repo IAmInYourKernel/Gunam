@@ -12,3 +12,4 @@ categories = ["embedded", "os", "network-programming"]
 readme = "README.md"
 
 [dependencies]
+libc = "0.2"
