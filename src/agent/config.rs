@@ -26,6 +26,15 @@ pub enum Transport {
     Mqtt { broker: String, topic: String },
 }
 
+#[derive(Debug,Clone)]
+
+pub enum ThreadPolicy{
+    Auto,
+    Shared,
+    Dedicated,
+    CallerThread
+}
+
 impl Default for Transport {
     fn default() -> Self {
         Transport::None

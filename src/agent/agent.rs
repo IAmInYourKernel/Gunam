@@ -1,4 +1,4 @@
-use crate::agent::config::{PollStrategy,Transport,SensorKind};
+use crate::agent::config::{PollStrategy, SensorKind, ThreadPolicy, Transport};
 
 #[derive(Debug)]
 
@@ -9,7 +9,7 @@ running:bool
 }
 
 impl GunamAgent {
-    pub fn new (sensors:Vec<(SensorKind,PollStrategy)>,transport:Transport)->Self{
+    pub fn new (sensors:Vec<(SensorKind,PollStrategy)>,transport:Transport,)->Self{
         Self{
             sensors,
             transport,
@@ -19,7 +19,7 @@ impl GunamAgent {
     pub fn poll(&self){
 
         for(kind,strategy) in &self.sensors{
- println!("Polling {:?} with strategy {:?} ",kind,strategy)
+ println!("Polling {:?} with strategy {:?}",kind,strategy)
         }
     }
 
